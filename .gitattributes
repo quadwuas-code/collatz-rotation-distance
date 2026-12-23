@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# The package checksums and the recorded outputs cover the original bytes.
+lean/** -text !eol -filter -ident
+verification/*.txt -text !eol -filter -ident
+verification/*.json -text !eol -filter -ident
+*.zip binary

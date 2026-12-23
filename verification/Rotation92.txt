@@ -1,0 +1,14 @@
+ordinary_rotation92 : ∀ (n k j s : ℕ),
+  0 < n →
+    0 < k →
+      Collatz.iterate k n = n →
+        (∀ (t : ℕ), 0 < t → t < k → Collatz.iterate t n ≠ n) →
+          0 < j →
+            j < oddCount n k →
+              1 ≤ s →
+                {i ∈ Finset.range (oddCount n k) | fee n i ≠ fee n ((i + j) % oddCount n k)}.card ≤ s →
+                  oddCount n k ≤ 2 ^ 2 ^ 2 ^ (92 * s)
+'End92.ordinary_rotation92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'End92.ordinary_first_hits92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'End92.certified_target92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theorems.schmidt_subspace_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

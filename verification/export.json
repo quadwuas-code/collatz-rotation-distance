@@ -1,0 +1,13 @@
+{
+  "request": {
+    "module": "Rotation92",
+    "object": "c453766beb6a55a51aab5267cf2af69bf9f85c84307da7f20bdc40f0431706c3",
+    "goals": [
+      "End92.ordinary_rotation92",
+      "End92.ordinary_first_hits92",
+      "End92.certified_target92"
+    ]
+  },
+  "sha256": "57694134e9c38f1eb38701e3383023583e5716f646444769c3af861a793b439c",
+  "compressed": "d69369e51a332527f8d42777961fe46325b3deba2d45c1c6c40316087f9d06bc"
+}

@@ -1,0 +1,96 @@
+theorem End92.ordinary_rotation92 (n k j s : Nat) (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) n)
+  (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) k) (a._@._internal._hyg.0 : Eq (Collatz.iterate k n) n)
+  (a._@._internal._hyg.0 : (forall (t : Nat), LT.lt (OfNat.ofNat 0) t → LT.lt t k → Ne (Collatz.iterate t n) n))
+  (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) j) (a._@._internal._hyg.0 : LT.lt j (End92.oddCount n k))
+  (a._@._internal._hyg.0 : LE.le (OfNat.ofNat 1) s)
+  (a._@._internal._hyg.0 :
+    LE.le
+      (Finset.card
+        (Finset.filter
+          (fun (i : Nat) => Ne (End92.fee n i) (End92.fee n (HMod.hMod (HAdd.hAdd i j) (End92.oddCount n k))))
+          (Finset.range (End92.oddCount n k)))) s) :
+  LE.le (End92.oddCount n k)
+    (HPow.hPow (OfNat.ofNat 2)
+      (HPow.hPow (OfNat.ofNat 2) (HPow.hPow (OfNat.ofNat 2) (HMul.hMul (OfNat.ofNat 92) s)))) :=
+  _
+
+theorem End92.ordinary_first_hits92 : End92.V12.DirectTarget := _
+
+theorem End92.certified_target92 : End92.Target92 := _
+
+theorem Theorems.schmidt_subspace_effective :
+  forall {K : Type 0} [inst._@.Theorems.Subspace.3775934742._hygCtx._hyg.3 : Field K]
+    [inst._@.Theorems.Subspace.3775934742._hygCtx._hyg.6 : NumberField K] {d n R : Nat}
+    (degree : Eq (Module.finrank Rat K) d) (forms : Finset (Fin n → K)) (card : Eq (Finset.card forms) R) {η : Real}
+    (height_le :
+      (forall (l : Fin n → K),
+      Membership.mem forms l → LE.le (HDiv.hDiv (Height.logHeight (Fin.cons (OfNat.ofNat 1) l)) (Nat.cast d)) η))
+    (S : Finset (NumberField.FinitePlace K)) (L : NumberField.InfinitePlace K → Fin n → Fin n → K)
+    (M : NumberField.FinitePlace K → Fin n → Fin n → K)
+    (infinite_mem : (forall (w : NumberField.InfinitePlace K) (i : Fin n), Membership.mem forms (L w i)))
+    (finite_mem :
+      (forall (v : NumberField.FinitePlace K),
+      Membership.mem S v → (forall (i : Fin n),
+      Membership.mem forms (M v i))))
+    (infinite_independent : (forall (w : NumberField.InfinitePlace K), LinearIndependent K (L w)))
+    (finite_independent : (forall (v : NumberField.FinitePlace K), Membership.mem S v → LinearIndependent K (M v)))
+    (t : Nat) {x : Fin n → K} (hx : Ne x (OfNat.ofNat 0)) {H : Real},
+  LE.le (Height.mulHeight x) H → LE.le
+      (HMul.hMul
+        (Finset.prod Finset.univ
+          (fun (w : NumberField.InfinitePlace K) =>
+          Finset.prod Finset.univ
+            (fun (i : Fin n) =>
+            HPow.hPow
+              (HDiv.hDiv (DFunLike.coe w (dotProduct (L w i) x)) (iSup (fun (j : Fin n) => DFunLike.coe w (x j))))
+              (NumberField.InfinitePlace.mult w))))
+        (Finset.prod S
+          (fun (v : NumberField.FinitePlace K) =>
+          Finset.prod Finset.univ
+            (fun (i : Fin n) =>
+            HDiv.hDiv (DFunLike.coe v (dotProduct (M v i) x)) (iSup (fun (j : Fin n) => DFunLike.coe v (x j)))))))
+      (HPow.hPow H
+        (Neg.neg (HAdd.hAdd (Nat.cast n) (HDiv.hDiv (OfNat.ofNat 1) (HAdd.hAdd (Nat.cast t) (OfNat.ofNat 1)))))) →
+  LE.le
+      (HMul.hMul
+        (HPow.hPow (OfNat.ofNat 2)
+          (HMul.hMul
+            (HMul.hMul
+              (HPow.hPow (HMul.hMul (OfNat.ofNat 16) (HAdd.hAdd (HAdd.hAdd n R) (OfNat.ofNat 1)))
+                (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) n) (OfNat.ofNat 37)))
+              (HPow.hPow (HAdd.hAdd t (OfNat.ofNat 1)) (OfNat.ofNat 4)))
+            (HPow.hPow
+              (HAdd.hAdd
+                (Nat.log (OfNat.ofNat 2) (HMul.hMul (HAdd.hAdd d (OfNat.ofNat 1)) (HAdd.hAdd t (OfNat.ofNat 1))))
+                (OfNat.ofNat 1)) (OfNat.ofNat 3))))
+        (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd (OfNat.ofNat 1) η) (Real.log (abs (Int.cast (NumberField.discr K)))))
+          (HDiv.hDiv
+            (Finset.sum S
+              (fun (v : NumberField.FinitePlace K) =>
+              Real.log
+                (Nat.cast
+                  (DFunLike.coe Ideal.absNorm
+                    (IsDedekindDomain.HeightOneSpectrum.asIdeal (NumberField.FinitePlace.maximalIdeal v))))))
+            (Nat.cast d)))) (HDiv.hDiv (Real.log H) (Nat.cast d)) →
+  Exists
+    (fun (y : Fin n → K) =>
+    And (Ne y (OfNat.ofNat 0))
+      (And (Eq (dotProduct y x) (OfNat.ofNat 0))
+        (LE.le (HDiv.hDiv (Height.logHeight y) (Nat.cast d))
+          (HMul.hMul
+            (HMul.hMul (HPow.hPow (OfNat.ofNat 4) n)
+              (HPow.hPow (HAdd.hAdd (Nat.cast n) (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+            (HAdd.hAdd (OfNat.ofNat 1) η))))) :=
+  _
+
+theorem End92.rotation92_of_effective (effective : End92.EffectiveST) : End92.Target92 := _
+
+theorem End92.V12.target_iff_direct : Iff End92.Target92 End92.V12.DirectTarget := _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 112180 declarations with no errors

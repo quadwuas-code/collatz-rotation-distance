@@ -1,0 +1,11 @@
+{
+  "inventory": "f2f67ec8d7422237d2ed2645cb9cad1918a01f749a9796b081b473256af4ae69",
+  "tools": {
+    "lean": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+    "leanexport": "9e5cbe27d714a7c16dc3e35881a6a66c871ec4339c1bb15f640f8998aa0ddcc5",
+    "nanoda_bin": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+    "con-leche": "5dc6d10f2608e217464b92fbcf823dbff3fc82f80f2610654da5d0b5f58e8538"
+  },
+  "mathlib": "363d54c52d97d4862ef130b874519053f6f5da4095f1b825bf6d9cd8063ebee5",
+  "headers": true
+}

@@ -1,0 +1,15 @@
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: parse done: 108935 fold records — 108927 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=3.3s (parse 3.3s)
+con-leche: install 0/108935 basis block ConLeche.BasisKind.eqK t=3.3s
+con-leche: install 25000/108935 theorem Submonoid.comap_top t=7.9s
+con-leche: install 50000/108935 theorem ContinuousLinearMap.compSLₗ._proof_3 t=9.8s
+con-leche: install 75000/108935 def _private.Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic.0.CStarAlgebra.nonneg_tfae.match_1_3 t=12.7s
+con-leche: install 100000/108935 theorem ModP.Plane.sum_sub_dim_le_relVal_of_leading_mem._proof_1_16 t=15.1s
+con-leche: install done: 108935/108935 declarations installed, 107366 checks pending t=16.3s (install 12.9s)
+con-leche: check 25000/107366 theorem RingSubgroupsBasis.toRingFilterBasis._proof_5 t=39.0s
+con-leche: check 50000/107366 theorem measurable_tProd_mk t=84.5s
+con-leche: check 75000/107366 theorem instCountableDFinsupp t=187.0s
+con-leche: check 100000/107366 theorem _private.Mathlib.NumberTheory.Padics.Hensel.0.calc_eval_z'._proof_2 t=285.2s
+con-leche: check done: 107366/107366 t=336.3s (check 320.0s)
+con-leche: done: parse 3.3s, install 12.9s, check 320.0s, 1 worker t=336.3s
+con-leche: accepted 108905 declarations (--verified)

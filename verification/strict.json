@@ -1,0 +1,25 @@
+{
+  "use_stdin": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "num_threads": 1,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "End92.ordinary_rotation92",
+    "End92.ordinary_first_hits92",
+    "End92.certified_target92",
+    "Theorems.schmidt_subspace_effective",
+    "End92.rotation92_of_effective",
+    "End92.V12.target_iff_direct"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false
+  },
+  "print_success_message": true
+}

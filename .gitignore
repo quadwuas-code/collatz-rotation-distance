@@ -1,0 +1,11 @@
+/.lake/
+/build/
+**/__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.ndjson
+*.zip
+.env
+.DS_Store
+Thumbs.db
